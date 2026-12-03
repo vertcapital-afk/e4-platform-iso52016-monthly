@@ -1,11 +1,16 @@
 # e4-platform ISO 52016-1 monthly — Method Effect Assessment
 
 This repository contains the factorial results, intermediate quantities,
-sensitivity results and evaluation and figure scripts supporting the study
-*"Separating the Method Effect from Comparison-Protocol Confounds in the
-Migration from ISO 13790 to ISO 52016-1"* (Tadeu, under revision, 2026). This is
-the state for revision R1 at Energy & Buildings, manuscript ENB-D-26-06604.
-The study has not been accepted or published.
+sensitivity results and evaluation and figure scripts supporting the article
+
+> Tadeu, S. F. (2027). Separating the method effect from comparison-protocol
+> confounds in the migration from ISO 13790 to ISO 52016-1. *Energy and
+> Buildings*, 376, 118606. https://doi.org/10.1016/j.enbuild.2026.118606
+
+(manuscript ENB-D-26-06604; received 6 September 2026, revised 5 November
+2026, accepted 26 November 2026, available online 28 November 2026). The data
+and scripts are those of revision R1, the accepted version; between R1 and
+publication only status and citation text changed (see Versions).
 
 The study is a factorial of 64 building–city–climate-base cells, each
 evaluated by two methods (128 method evaluations). It spans two calculation
@@ -13,11 +18,20 @@ methods, two climate bases, eight Census-weighted Portuguese reference
 buildings and four cities. The proprietary calculation engine, the source
 climate files and the EPB source workbooks are not included.
 
-Section, table and figure numbers below refer to the R1 manuscript.
+Section, table and figure numbers below refer to the published article; they
+are the same as in the R1 manuscript.
 
 ## Versions
 
-- **R1** (this state): data and scripts supporting revision R1.
+- **Published** (this state, tag `published-ENB-376-118606`): the R1 data and
+  scripts, with the publication reference added to this README, to
+  `LICENSE-DATA` and to the new `CITATION.cff`, and the status line of
+  `resultados/NUMEROS_revisao_A13.md` updated in its producer
+  (`figures/numeros_revisao.py`) and regenerated; no data value changed.
+- **R1**: tag `R1-ENB-D-26-06604` (commit
+  `d6ba4463d9ccb67d1810d3f79ee519c4b156c0d5`): data and scripts supporting
+  revision R1. `resultados/ORIGEM_R1.json` records the SHA-256 of every file of
+  that state and is kept unchanged as its provenance record.
 - **Before R1**: tag `public-before-R1-ENB-D-26-06604` (commit
   `9d80a6e9cd7414283b95ef3893ef60f0db7ae0ec`). This tag archives the public
   repository snapshot associated with ENB-D-26-06604 before the R1 update. It
@@ -95,9 +109,11 @@ reproduce those experiments in a clone of this repository.
 
 ### Figures
 
-The figures cited in R1 are `figures/submissao_R1/Fig1`–`Fig10` (PNG and
-PDF). `Graphical_abstract` is separate. The files in `figures/saida_revisao/`
-use the original numbering and are generation intermediates.
+Figs. 1–10 of the article are `figures/submissao_R1/Fig1`–`Fig10` (PNG and
+PDF), as submitted with R1. `Graphical_abstract` in the same folder is
+byte-identical to Fig. 5: the producer saves one figure under both names. The
+files in `figures/saida_revisao/` use the original numbering and are generation
+intermediates.
 
 | Original number | R1 number | Content (producer name) |
 |---|---|---|
@@ -187,6 +203,11 @@ anatomies; the 128 irradiation-window observations.
 The check counts announced with the submitted version (37/37 and 9/9) belong
 to that version and do not stand in for this log.
 
+Re-run on 3 December 2026 on the published state (Python 3.13, Linux, without
+the engine): `verificar_revisao_a13.py` 76 PASS · 0 FAIL · 3 SKIP · 2 INFO, exit
+code 0; `--controlo-negativo` 16/16 detected for the expected reason, exit code
+0.
+
 ## Envelope parity
 
 The study requires identical envelope inputs on the two calculation axes.
@@ -247,6 +268,19 @@ Data: CC BY 4.0 (see `LICENSE-DATA`).
 
 ## Citation
 
-Tadeu, S. F. (2026). *Separating the Method Effect from Comparison-Protocol
-Confounds in the Migration from ISO 13790 to ISO 52016-1.* Manuscript under
-revision, Energy & Buildings, ENB-D-26-06604.
+Tadeu, S. F. (2027). Separating the method effect from comparison-protocol
+confounds in the migration from ISO 13790 to ISO 52016-1. *Energy and
+Buildings*, 376, 118606. https://doi.org/10.1016/j.enbuild.2026.118606
+
+```bibtex
+@article{Tadeu2027MethodEffect,
+  author  = {Tadeu, S{\'e}rgio Fernando},
+  title   = {Separating the method effect from comparison-protocol confounds
+             in the migration from {ISO} 13790 to {ISO} 52016-1},
+  journal = {Energy and Buildings},
+  volume  = {376},
+  pages   = {118606},
+  year    = {2027},
+  doi     = {10.1016/j.enbuild.2026.118606}
+}
+```

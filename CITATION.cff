@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article below."
+title: "e4-platform ISO 52016-1 monthly — Method Effect Assessment (data and evaluation scripts)"
+type: dataset
+authors:
+  - family-names: Tadeu
+    given-names: Sérgio Fernando
+    affiliation: "Instituto de Soldadura e Qualidade (ISQ)"
+    orcid: "https://orcid.org/0000-0003-2664-0834"
+repository-code: "https://github.com/vertcapital-afk/e4-platform-iso52016-monthly"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Tadeu
+      given-names: Sérgio Fernando
+      affiliation: "Instituto de Soldadura e Qualidade (ISQ)"
+      orcid: "https://orcid.org/0000-0003-2664-0834"
+  title: "Separating the method effect from comparison-protocol confounds in the migration from ISO 13790 to ISO 52016-1"
+  journal: "Energy and Buildings"
+  volume: 376
+  start: 118606
+  year: 2027
+  doi: "10.1016/j.enbuild.2026.118606"

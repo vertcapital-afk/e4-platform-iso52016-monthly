@@ -1,6 +1,6 @@
 # NÚMEROS DA REVISÃO R1 — Artigo 13
 
-Resumo de estatísticas calculadas dos dados depositados do R1 (Energy & Buildings, ENB-D-26-06604; manuscrito em revisão, não aceite nem publicado). **Não é uma verificação exaustiva do manuscrito**: a verificação, com âncoras e controlos negativos, é `scripts/verificar_revisao_a13.py`.
+Resumo de estatísticas calculadas dos dados depositados do R1 (Energy & Buildings, ENB-D-26-06604; publicado: Energy and Buildings 376 (2027) 118606, https://doi.org/10.1016/j.enbuild.2026.118606). **Não é uma verificação exaustiva do manuscrito**: a verificação, com âncoras e controlos negativos, é `scripts/verificar_revisao_a13.py`.
 
 Gerado por `figures/numeros_revisao.py` a partir de `resultados/grelha_artigo13_REVISAO.json` (DGEG2025-A, hora solar verificada) e `resultados/grelha_artigo13_2013_REVISAO.json` (REG-2013, clima tabelado). **Não editar à mão**: regenerar com `py figures\numeros_revisao.py`.
 
